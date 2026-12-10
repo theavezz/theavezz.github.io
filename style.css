@@ -1,7 +1,7 @@
 html {
     background-color: black;
     font-family: 'Courier New', Courier, monospace;
-    text-align: center
+    text-align:center;
 }
 
 :root {
@@ -11,14 +11,8 @@ html {
 body {
     margin-top: 70px;
     margin-bottom: 70px;
-}
-
-h1, h2 {
-    color: white;
-}
-
-a {
-    color: yellow;
+    margin-left: 70px;
+    margin-right: 70px;
 }
 
 ul {
@@ -31,20 +25,28 @@ li {
     margin-bottom: 10px;
 }
 
-h2 {
+h1, h2 {
     margin-top: 30px;
 }
 
+h1, h2, h3 {
+    color: whitesmoke;
+}
+
+a {
+    color: #ff2f6e;
+}
+
 p {
-    color: gray;
+    color:#FFDEDE
 }
 
 ::-moz-selection { /*firefox*/
   color: black;
-  background: yellow;
+  background: #CF0F47
 }
 
 ::selection {
   color: black;
-  background: yellow;
+  background: #CF0F47;
 }
